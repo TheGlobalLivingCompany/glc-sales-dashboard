@@ -422,3 +422,9 @@
 - Broker cohort now includes Lux Vant and Knight Frank (two entries)
 - Intent and one unnamed Broker entry also added
 - Olle Kjellberg has no changes this week
+
+## 2026-11-30
+
+- David Ives added 8 new contacts this week: H&H (Developer), White & Co (Broker), Investor - City Tower (Investor/End client, 2 contacts), Whitefox (Broker), Intent (Other), No5 (Broker), and Aman (Developer)
+- David Ives' total moved from 472 to 480
+- Olle Kjellberg has no changes this week
