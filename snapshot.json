@@ -6137,11 +6137,115 @@
         "e": null,
         "a": null,
         "n": ""
+      },
+      {
+        "id": "2925272744",
+        "w": "2026-11-30",
+        "d": "2026-11-30",
+        "c": "H&H",
+        "p": "Sahali Saleem",
+        "co": "Developer",
+        "t": "Existing client meeting",
+        "o": "Relationship advance",
+        "e": null,
+        "a": null,
+        "n": ""
+      },
+      {
+        "id": "2925272779",
+        "w": "2026-11-30",
+        "d": "2026-11-30",
+        "c": "White & Co",
+        "p": "Indiana Jones",
+        "co": "Broker",
+        "t": "Existing client meeting",
+        "o": "Relationship advance",
+        "e": null,
+        "a": null,
+        "n": ""
+      },
+      {
+        "id": "2925272792",
+        "w": "2026-11-30",
+        "d": "2026-11-30",
+        "c": "Investor - City Tower",
+        "p": "Viktoras Gutauskas",
+        "co": "Investor/End client",
+        "t": "New client meeting",
+        "o": "Introduce Global Living",
+        "e": null,
+        "a": null,
+        "n": ""
+      },
+      {
+        "id": "2925290137",
+        "w": "2026-11-30",
+        "d": "2026-11-30",
+        "c": "Investor - City Tower",
+        "p": "Melissa",
+        "co": "Investor/End client",
+        "t": "New client meeting",
+        "o": "Introduce Global Living",
+        "e": null,
+        "a": null,
+        "n": ""
+      },
+      {
+        "id": "2925290347",
+        "w": "2026-11-30",
+        "d": "2026-11-30",
+        "c": "Whitefox",
+        "p": "Ali",
+        "co": "Broker",
+        "t": "New client meeting",
+        "o": "Introduce Global Living",
+        "e": null,
+        "a": null,
+        "n": ""
+      },
+      {
+        "id": "2925291120",
+        "w": "2026-11-30",
+        "d": "2026-12-01",
+        "c": "Intent",
+        "p": "Christian Ciraolo",
+        "co": "Other",
+        "t": "Existing client meeting",
+        "o": "Relationship advance",
+        "e": null,
+        "a": null,
+        "n": ""
+      },
+      {
+        "id": "2925273114",
+        "w": "2026-11-30",
+        "d": "2026-12-01",
+        "c": "No5",
+        "p": "Rebecca Thompson",
+        "co": "Broker",
+        "t": "New client meeting",
+        "o": "Introduce Global Living",
+        "e": null,
+        "a": null,
+        "n": ""
+      },
+      {
+        "id": "2925291280",
+        "w": "2026-11-30",
+        "d": "2026-12-01",
+        "c": "Aman",
+        "p": "Dasha Seddon",
+        "co": "Developer",
+        "t": "New client meeting",
+        "o": "Introduce Global Living",
+        "e": null,
+        "a": null,
+        "n": ""
       }
     ],
     "dashboard": {
-      "thisWeek": "2026-11-16",
-      "planTotal": 12,
+      "thisWeek": "2026-11-30",
+      "planTotal": 8,
       "planByType": [
         {
           "k": "Intro / first meeting",
@@ -6149,11 +6253,11 @@
         },
         {
           "k": "Existing client meeting",
-          "v": 8
+          "v": 3
         },
         {
           "k": "New client meeting",
-          "v": 4
+          "v": 5
         },
         {
           "k": "Event",
@@ -6206,9 +6310,9 @@
           "v": 0
         }
       ],
-      "lastWeek": "2026-11-09",
+      "lastWeek": "2026-11-16",
       "lastWeekTotalActual": 0,
-      "lastWeekTotalTarget": 18,
+      "lastWeekTotalTarget": 12,
       "lastWeekOutcomes": [
         {
           "k": "Introduce Global Living",
