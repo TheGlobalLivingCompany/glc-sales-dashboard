@@ -1,1 +1,1 @@
-window.GLC_REMINDERS = {"generated":"2026-11-30T05:50:57.257Z","items":[{"id":"2770564502","person":"Olle Kjellberg","client":"Betterhomes","date":"2026-07-07","text":"Schedule meeting with Marcus and Rupert to discuss Global Living visibility and introduction week presentation."}]};
+window.GLC_REMINDERS = {"generated":"2026-12-14T07:00:04.771Z","items":[{"id":"2770564502","person":"Olle Kjellberg","client":"Betterhomes","date":"2026-07-07","text":"Schedule meeting with Marcus and Rupert to discuss Global Living visibility and introduction week presentation."}]};

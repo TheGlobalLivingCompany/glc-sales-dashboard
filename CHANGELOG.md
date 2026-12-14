@@ -428,3 +428,12 @@
 - David Ives added 8 new contacts this week: H&H (Developer), White & Co (Broker), Investor - City Tower (Investor/End client, 2 contacts), Whitefox (Broker), Intent (Other), No5 (Broker), and Aman (Developer)
 - David Ives' total moved from 472 to 480
 - Olle Kjellberg has no changes this week
+
+## 2026-12-14
+
+- David Ives added 10 new line items this week, bringing his total from 480 to 490
+- New Developer cohort clients added: Arada, H&H, and Mr Eight
+- New Other cohort clients added: GAA, Verbaflo, and Lend Ease
+- Investor/End client entries added for Investor - City Tower (2 entries)
+- Haus & Haus added as a Broker cohort client
+- Olle Kjellberg has no changes this week
