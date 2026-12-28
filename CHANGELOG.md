@@ -437,3 +437,11 @@
 - Investor/End client entries added for Investor - City Tower (2 entries)
 - Haus & Haus added as a Broker cohort client
 - Olle Kjellberg has no changes this week
+
+## 2026-12-28
+
+- David Ives added 9 new entries, bringing his total from 490 to 499
+- New investor clients added: Vida DM and City Tower (2 entries)
+- New broker clients added: Enclave, API, and Bloom Homes
+- New developer clients added: Millhill and H&H (2 entries)
+- Olle Kjellberg has no changes this week
